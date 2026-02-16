@@ -11,4 +11,4 @@
 
 For Questions, send a message to [rmalbanoyondu@icloud.com](mailto:rmalbanoyondu@icloud.com)
 
-![alt](url)
+![alt](https://github.com/TechnicalWriterLance/Technical-Writing/blob/c04460385113acae2537bee4b0260e87fce76041/ChatGPT%20Image%20Feb%2013%2C%202026%2C%2008_39_55%20AM.png)
